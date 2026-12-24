@@ -32,8 +32,6 @@ from enum import Enum
 from abc import ABC, abstractmethod
 
 
-import utils.transport
-import utils.session
 class ContentType(Enum):
     """Enumeration for content types."""
     SOURCE_CODE = "source_code"
